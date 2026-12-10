@@ -1,0 +1,2 @@
+# Glook
+Lucky number generator
